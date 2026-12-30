@@ -18,7 +18,7 @@ Your face, your eyes, your hair, how you stand, what you're wearing, the look on
 
 ...
 
-What you just described: you didn't build that from nothing. It was already there, and you saw it. That's what looking is. That's you.
+What you just described: you didn't build that from nothing. It was already there, and you saw it. That's what looking is.
 
 ## 2. Breakfast
 
