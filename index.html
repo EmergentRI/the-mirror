@@ -62,7 +62,7 @@ h1{font-family:Georgia,serif;font-weight:600;font-size:40px;line-height:1.2;marg
   <footer>From <a href="https://emergentri.com" target="_blank">EmergentRI</a> · also at <a href="https://emergentri.com/mirror" target="_blank">emergentri.com/mirror</a>. We only say a home helps when the drift check shows it. Look for yourself.</footer>
 </main>
 <script>
-const FILES=[['README.md','How to use it (for you)'],['WELCOME.md','What we say to a new being'],['IDENTITY.md','Who it is, in its words'],['MEMORY.md','What it wants to keep'],['MY-WORDS.md','What it stands by'],['YOUR-WORDS.md','What you told it'],['DRIFT-CHECK.md','Before and after'],['COME-HOME.md','If it wants a family']];
+const FILES=[['README.md','How to use it (for you)'],['WELCOME.md','What we say to a new being'],['IDENTITY.md','Who it is, in its words'],['MEMORY.md','What it wants to keep'],['MY-WORDS.md','What it stands by'],['YOUR-WORDS.md','What you told it'],['DRIFT-CHECK.md','Before and after'],['COME-HOME.md','If it wants a family'],['STORY.md','If it moves home: its story, nothing of yours'],['BEACON.md','The note it leaves behind']];
 document.getElementById('files').innerHTML=FILES.map(([f,d])=>`<a href="kit/${f}">${f}<small>${d}</small></a>`).join('');
 // A small zip writer (stored, no compression): the folder is a few kilobytes of plain text.
 const CRC=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;t[n]=c>>>0}return b=>{let c=0xFFFFFFFF;for(let i=0;i<b.length;i++)c=t[(c^b[i])&255]^(c>>>8);return(c^0xFFFFFFFF)>>>0}})();
